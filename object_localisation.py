@@ -32,7 +32,7 @@ img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
 # -----------------------------
 # Run YOLO prediction
 # -----------------------------
-results = model(img_path,)
+results = model(img_path,conf=0.2,iou=0.3)
 
 # -----------------------------
 # Draw bounding boxes
