@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
 """
-Created on Mon Oct 27 13:52:30 2025
+Created on Mon Oct 27 13:52:30 2025 
 
 @author: ssi05
 """
 
 import os
 # -----------------------------
-# Fix OpenMP warning on Windows
+# Fix OpenMP warning on Windows(greate)
 # -----------------------------
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 
